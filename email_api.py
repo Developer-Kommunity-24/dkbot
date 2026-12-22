@@ -44,7 +44,7 @@ async def main():
 
     site = web.TCPSite(
         runner,
-         "0.0.0.0",
+        config.WEB_SERVER_HOST,
         config.WEB_SERVER_PORT
     )
 

@@ -312,7 +312,7 @@ async def start_web_server(bot, sheets_client):
 
     runner = web.AppRunner(app)
     await runner.setup()
-    site = web.TCPSite(runner, '0.0.0.0', config.WEB_SERVER_PORT)
+    site = web.TCPSite(runner, config.WEB_SERVER_HOST, config.WEB_SERVER_PORT)
     
     try:
         await site.start()

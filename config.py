@@ -30,6 +30,7 @@ GUILD_ID = int(
 
 # --- Webhook ---
 WEBHOOK_SECRET_KEY = get_env("WEBHOOK_SECRET_KEY", required=True)
+WEB_SERVER_HOST = get_env("HOST", "0.0.0.0")
 WEB_SERVER_PORT = int(get_env("PORT", 8080))
 
 # --- Database ---
